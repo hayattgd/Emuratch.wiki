@@ -40,7 +40,7 @@
 - [ ] `looks_nextbackdrop`
 - [x] `looks_changesizeby`
 - [x] `looks_setsizeto`
-- [ ] `looks_changeeffectby` (effects are probably going to implement last because of technical difficulty)
+- [ ] `looks_changeeffectby` (effects are probably going to be implemented last because of technical difficulty)
 - [ ] `looks_seteffectto`
 - [ ] `looks_cleargraphiceffects`
 - [x] `looks_show`
