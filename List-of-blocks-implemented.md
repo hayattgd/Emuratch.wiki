@@ -20,7 +20,7 @@
 - [x] `motion_setx`
 - [x] `motion_changeyby`
 - [x] `motion_sety`
-- [ ] `motion_ifonedgebounce`
+- [x] `motion_ifonedgebounce`
 - [ ] `motion_setrotationstyle` (rotation style isnt implemented yet)
 - [x] `motion_xposition`
 - [x] `motion_yposition`
