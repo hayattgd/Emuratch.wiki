@@ -145,7 +145,6 @@
 - [ ] `data_changevariableby`
 - [ ] `data_showvariable`
 - [ ] `data_hidevariable`
-
 - [ ] `data_listcontents`
 - [ ] `data_addtolist`
 - [ ] `data_deleteoflist`
@@ -168,3 +167,5 @@
 - [ ] `argument_reporter_boolean`
 
 ---
+
+72/137 Implemented in total
