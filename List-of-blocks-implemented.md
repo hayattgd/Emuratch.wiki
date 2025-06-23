@@ -21,7 +21,7 @@
 - [x] `motion_changeyby`
 - [x] `motion_sety`
 - [x] `motion_ifonedgebounce`
-- [ ] `motion_setrotationstyle` (rotation style isnt implemented yet)
+- [x] `motion_setrotationstyle`
 - [x] `motion_xposition`
 - [x] `motion_yposition`
 - [x] `motion_direction`
@@ -168,4 +168,4 @@
 
 ---
 
-72/137 Implemented in total
+73/137 Implemented in total
