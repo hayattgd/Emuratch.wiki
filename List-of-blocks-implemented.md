@@ -160,9 +160,9 @@
 
 ## My Blocks
 
-- [ ] `procedures_definition`
-- [ ] `procedures_prototype`
-- [ ] `procedures_call`
+- `procedures_definition` (no arguments, only calling)
+- `procedures_prototype`
+- `procedures_call`
 - [ ] `argument_reporter_string_number`
 - [ ] `argument_reporter_boolean`
 
