@@ -123,7 +123,7 @@
 - [x] `operator_subtract`
 - [x] `operator_multiply`
 - [x] `operator_divide`
-- `operator_random` (not integer, only floating numbers)
+- [x] `operator_random`
 - [x] `operator_gt`
 - [x] `operator_lt`
 - [x] `operator_equals`
