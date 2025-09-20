@@ -87,7 +87,7 @@ Input of `control_if`
 ```
 
 This time, we have 2 inputs. One is for condition (`sensing_keypressed`) and second one for substack (`motion_movesteps`).
-`"a"` and `"b"` is not it's actual value, but instead, it's an id of block to reference.
+`"B"` and `"C"` is not it's actual value, but instead, it's an id of block to reference.
 
 ---
 
