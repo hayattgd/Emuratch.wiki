@@ -136,7 +136,7 @@
 - [x] `operator_contains`
 - [x] `operator_mod`
 - [x] `operator_round`
-- `operator_mathop`
+- [x] `operator_mathop`
 
 ## Variables + Lists
 
