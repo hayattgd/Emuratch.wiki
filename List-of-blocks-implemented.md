@@ -133,9 +133,9 @@
 - [x] `operator_join`
 - [x] `operator_letter_of`
 - [x] `operator_length`
-- [ ] `operator_contains`
-- [ ] `operator_mod`
-- [ ] `operator_round`
+- [x] `operator_contains`
+- [x] `operator_mod`
+- [x] `operator_round`
 - [ ] `operator_mathop`
 
 ## Variables + Lists
